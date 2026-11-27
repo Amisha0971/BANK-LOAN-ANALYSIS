@@ -129,7 +129,7 @@ Bad loans show a $28.2M recovery gap. Further analysis by loan term, grade, and 
 | [BANK_LOAN_ANALYSIS_PROJECT DASHBOARD.pdf](./BANK_LOAN_ANALYSIS_PROJECT%20DASHBOARD.pdf) | All 3 dashboards in PDF |
 | [Bank Loan Analysis project-DESKTOP-6T3AV6G.xlsx](./Bank%20Loan%20Analysis%20project-DESKTOP-6T3AV6G.xlsx) | Excel analysis file |
 | [Bank_Loan_Analysis_Documentation.docx](./Bank_Loan_Analysis_Documentation.docx) | Full project documentation |
-| [Bank Loan Query Document.docx](./Bank_Loan_Query_Document) | Query Documentation |
+| [Bank Loan Query Document.docx](./Bank_Loan_Query_Document.docx) | Query Documentation |
 
 ---
 
