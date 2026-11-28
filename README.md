@@ -1,7 +1,8 @@
 # 🏦 Bank Loan Analysis – Capstone Project
 
 This project focuses on analyzing a bank's lending activities to evaluate **loan performance, borrower behavior, and portfolio health** using **Excel, SQL, Power BI, and Python**.  
-The analysis tracks key lending KPIs and presents insights through interactive dashboards to support data-driven lending decisions.The same problem statement was solved in Excel, SQL, Python, and Power BI, and the results were cross-checked.
+The analysis tracks key lending KPIs and presents insights through interactive dashboards to support data-driven lending decisions.
+The same problem statement was solved in Excel, SQL, Python, and Power BI, and the results were cross-checked.
 
 ---
 
@@ -40,14 +41,15 @@ The objective of this project is to:
 
 ## 🔄 Project Workflow
 
-- Reviewed loan domain and lending lifecycle concepts
-- Cleaned and standardized raw loan data
-- Performed SQL analysis for KPI calculations → [View SQL Queries](./Finance_loan.sql)
-- Used Python for exploratory analysis and KPI validation → [View Python Notebook](./Bank%20Loan%20Analysis.ipynb)
-- Built star-schema data model in Power BI
-- Built a data model with a Date table in Power BI, and created DAX measures for KPIs, MTD, previous month, and MoM analysis
-- Developed interactive dashboards with filters and drill-downs → [View Dashboards PDF](./BANK_LOAN_ANALYSIS_PROJECT%20DASHBOARD.pdf)
+## 🔄 Project Workflow
 
+1. Reviewed loan domain concepts and the problem statement's KPI requirements
+2. Prepared the data (converted text date columns to DATE type in SQL)
+3. Calculated KPIs with SQL queries → [View SQL Queries](./Finance_loan.sql)
+4. Solved the same KPIs with Excel pivot tables and Python (pandas) → [View Python Notebook](./Bank%20Loan%20Analysis.ipynb)
+5. Compared results across Excel, SQL, Python, and Power BI
+6. Built a data model with a Date table in Power BI, and created DAX measures for KPIs, MTD, previous month, and MoM analysis
+7. Developed 3 interactive dashboards with filters and drill-downs → [View Dashboards PDF](./BANK_LOAN_ANALYSIS_PROJECT%20DASHBOARD.pdf)
 ---
 
 ## 📊 Dashboards Created
