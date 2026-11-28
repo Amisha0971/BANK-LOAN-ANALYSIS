@@ -1,8 +1,7 @@
 # 🏦 Bank Loan Analysis – Capstone Project
 
 This project focuses on analyzing a bank's lending activities to evaluate **loan performance, borrower behavior, and portfolio health** using **Excel, SQL, Power BI, and Python**.  
-The analysis tracks key lending KPIs and presents insights through interactive dashboards to support data-driven lending decisions.
-
+The analysis tracks key lending KPIs and presents insights through interactive dashboards to support data-driven lending decisions.<br>
 The same problem statement was solved in Excel, SQL, Python, and Power BI, and the results were cross-checked.
 
 ---
